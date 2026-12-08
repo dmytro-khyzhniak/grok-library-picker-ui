@@ -1,4 +1,5 @@
 # grok-library-picker-ui
+![description](grok-library-picker-ui-preview.png)
 
 > ⚠️ **Vibecoded.** This script was written with an AI assistant. Read it before you run it. It can **delete** items from your Grok account, and deletes cannot be undone. Use at your own risk. No warranty.
 
